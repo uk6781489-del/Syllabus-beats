@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "subject": "Pathology",
+      "chapter": "Cardiovascular",
+      "topicTitle": "Heart Failure Pathophysiology & Drugs",
+      "yieldLevel": 1,
+      "sourceNote": "Robbins p. 555"
+    },
+    {
+      "subject": "Pathology",
+      "chapter": "Cardiovascular",
+      "topicTitle": "Atherosclerosis & Plaque Rupture",
+      "yieldLevel": 1,
+      "sourceNote": "Robbins p. 498"
+    },
+    {
+      "subject": "Pharmacology",
+      "chapter": "Cardiovascular",
+      "topicTitle": "Antihypertensives — MOA & Side Effects",
+      "yieldLevel": 1,
+      "sourceNote": "Katzung ch. 11"
+    },
+    {
+      "subject": "Physiology",
+      "chapter": "Renal",
+      "topicTitle": "Glomerular Filtration Rate Regulation",
+      "yieldLevel": 2,
+      "sourceNote": "Guyton ch. 27"
+    },
+    {
+      "subject": "Microbiology",
+      "chapter": "Respiratory",
+      "topicTitle": "Streptococcus Pneumoniae Virulence Factors",
+      "yieldLevel": 2,
+      "sourceNote": "First Aid p. 137"
+    },
+    {
+      "subject": "Biochemistry",
+      "chapter": "Metabolism",
+      "topicTitle": "Glycolysis Regulation & Key Enzymes",
+      "yieldLevel": 1,
+      "sourceNote": "Lippincott ch. 7"
+    },
+    {
+      "subject": "Anatomy",
+      "chapter": "Neuroanatomy",
+      "topicTitle": "Brachial Plexus Lesions & Deficits",
+      "yieldLevel": 2,
+      "sourceNote": "Snell p. 462"
+    },
+    {
+      "subject": "Pathology",
+      "chapter": "Respiratory",
+      "topicTitle": "COPD vs Asthma Pathophysiology",
+      "yieldLevel": 1,
+      "sourceNote": "Robbins p. 678"
+    },
+    {
+      "subject": "Pharmacology",
+      "chapter": "CNS",
+      "topicTitle": "Antiepileptic Drugs — Mechanism Map",
+      "yieldLevel": 2,
+      "sourceNote": "Katzung ch. 24"
+    },
+    {
+      "subject": "Microbiology",
+      "chapter": "GI",
+      "topicTitle": "Hepatitis B Serology Interpretation",
+      "yieldLevel": 1,
+      "sourceNote": "First Aid p. 178"
+    },
+    {
+      "subject": "Pathology",
+      "chapter": "Endocrine",
+      "topicTitle": "Thyroid Disorders — Functional Classification",
+      "yieldLevel": 1,
+      "sourceNote": "Robbins p. 1102"
+    },
+    {
+      "subject": "Anatomy",
+      "chapter": "Musculoskeletal",
+      "topicTitle": "Rotator Cuff Muscles & Innervation",
+      "yieldLevel": 3,
+      "sourceNote": "Moore p. 811"
+    }
+  ]
+}
