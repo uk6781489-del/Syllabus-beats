@@ -9,3 +9,7 @@ if (settings.panicMode) {
     }
   }
 }
+final name = await FlutterTimezone.getLocalTimezone();
+tz.setLocalLocation(tz.getLocation(name));
+final tzInfo = await FlutterTimezone.getLocalTimezone();
+tz.setLocalLocation(tz.getLocation(tzInfo.identifier));
