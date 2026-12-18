@@ -1,0 +1,20 @@
+# 1. Create the project (if not already created)
+flutter create syllabus_pulse
+cd syllabus_pulse
+
+# 2. Replace lib/, pubspec.yaml, Android files as shown above
+
+# 3. Fetch dependencies
+flutter pub get
+
+# 4. Generate Drift code
+dart run build_runner build --delete-conflicting-outputs
+
+# 5. Run on device / emulator
+flutter run
+
+# 6. Build a release APK
+flutter build apk --release
+
+# 7. Install on a connected Android device
+flutter install
